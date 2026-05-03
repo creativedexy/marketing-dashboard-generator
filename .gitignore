@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+.env
+.env.local
+.env.*.local
+!.env.example
+*.log
+tmp/
+smoke-screenshots/
+outputs/
+reference_artifacts/
+brand-workspaces/*
+!brand-workspaces/_template/
+!brand-workspaces/_template/**

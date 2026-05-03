@@ -1,0 +1,47 @@
+{
+  "brandId": "replace-me",
+  "displayName": "Replace Me",
+  "outputDir": "./outputs/replace-me",
+  "sources": [
+    {
+      "channel": "linkedin",
+      "kind": "linkedin-organic-xlsx",
+      "path": "C:/Path/To/LinkedIn.xlsx",
+      "dateRangeHint": {
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "preferDayFirst": true
+      }
+    },
+    {
+      "channel": "facebook",
+      "kind": "facebook-content-xlsx",
+      "path": "C:/Path/To/Facebook.xlsx",
+      "dateRangeHint": {
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "preferDayFirst": true
+      }
+    },
+    {
+      "channel": "instagram",
+      "kind": "instagram-content-xlsx",
+      "path": "C:/Path/To/Instagram.xlsx",
+      "dateRangeHint": {
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "preferDayFirst": true
+      }
+    }
+  ],
+  "taxonomy": [
+    {
+      "name": "Primary Pillar",
+      "matchAny": ["primary phrase", "#primaryhashtag"]
+    },
+    {
+      "name": "Secondary Pillar",
+      "matchAny": ["secondary phrase", "#secondaryhashtag"]
+    }
+  ]
+}
